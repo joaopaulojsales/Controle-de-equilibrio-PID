@@ -28,6 +28,10 @@ A partir das inspeções físicas e do esquemático do projeto, o protótipo con
 | `SCL` (MPU-6050) | `A5` (`SCL`) | Clock I²C |
 | `VCC` / `GND` | `5V` / `GND` (comum) | Alimentação lógica e referência de terra unificada |
 
+
+##**Esquema elétrico do robô** 
+
+> Arquivo original em PDF disponível em [`hardware/Schematic_Carrinho-PID_2026-12-03.pdf`](hardware/Schematic_Carrinho-PID_2026-12-03.pdf).
 ## Parâmetros do Firmware (`carrinho_pid.ino`)
 
 - **Frequência de controle:** `100 Hz` (`dt = 0.01 s`, a cada `10000 µs` via `micros()`)
