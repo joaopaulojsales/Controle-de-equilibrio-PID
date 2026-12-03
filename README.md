@@ -12,13 +12,7 @@ A partir das inspeções físicas e do esquemático do projeto, o protótipo con
 - **Alimentação e estrutura:** Chassi com suporte superior/estrutural, chave liga/desliga e suporte de pilhas/baterias recarregáveis AA (Multilaser 2500 mAh Ni-MH 1,2 V) com referência de terra (`GND`) comum entre os módulos
 
 ### Registros Visuais do Protótipo
-
-| Vista Superior (Alimentação e Chassi) | Vista Frontal (Eletrônica e Motores) |
-| :---: | :---: |
-| ![Vista superior do robô equilibrista com suporte de pilhas e chave](<img width="1280" height="720" alt="WhatsApp Image 2026-11-29 at 17 43 33" src="https://github.com/user-attachments/assets/225c56b7-72d5-4842-859d-9202c3303e7b" />) | ![Vista frontal com Arduino Uno, ponte H L298N, MPU-6050 e motores DC](<img width="720" height="1280" alt="WhatsApp Image 2026-11-29 at 17 43 25" src="https://github.com/user-attachments/assets/9c502a8a-cc1a-4328-87ef-23c479da2f54" />)
- |
-
-> **Esquemático:** O diagrama elétrico do projeto encontra-se em `hardware/Schematic_Carrinho-PID_2026-12-03.pdf`.
+<img width="720" height="1280" alt="WhatsApp Image 2026-11-29 at 17 43 25" src="https://github.com/user-attachments/assets/bc9cf623-e3e8-465b-84fd-8831257d2260" />
 
 ## Pinagem e Conexões
 
