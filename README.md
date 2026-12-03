@@ -66,9 +66,4 @@ A partir das inspeções físicas e do esquemático do projeto, o protótipo con
 ```text
 ├── firmware/
 │   └── carrinho_pid.ino
-├── hardware/
-│   └── Schematic_Carrinho-PID_2026-12-03.pdf
-├── imagens/
-│   ├── vista_superior_baterias.jpeg
-│   └── vista_frontal_eletronica.jpeg
 └── README.md
