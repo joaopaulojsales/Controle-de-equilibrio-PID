@@ -12,7 +12,7 @@ A partir das inspeções físicas e do esquemático do projeto, o protótipo con
 - **Alimentação e estrutura:** Chassi com suporte superior/estrutural, chave liga/desliga e suporte de pilhas/baterias recarregáveis AA (Multilaser 2500 mAh Ni-MH 1,2 V) com referência de terra (`GND`) comum entre os módulos
 
 ### Registros Visuais do Protótipo
-<img width="858" height="953" alt="image" src="https://github.com/user-attachments/assets/b7f13c11-a01e-4d2e-b2ea-8bb0693359d3" />
+<img width="950" height="1056" alt="image" src="https://github.com/user-attachments/assets/13a2e10e-c0bf-4d23-8202-f9f66a7c7b26" />
 
 ## Pinagem e Conexões
 
