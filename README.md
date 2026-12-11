@@ -71,3 +71,7 @@ A partir das inspeções físicas e do esquemático do projeto, o protótipo con
 ├── firmware/
 │   └── carrinho_pid.ino
 └── README.md
+```
+
+## link do youtube
+https://youtube.com/shorts/S_ERitFu2mk?is=c8XsSyk2EkGHnoVt
